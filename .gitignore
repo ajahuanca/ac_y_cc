@@ -3,3 +3,5 @@ envPRA001
 __pycache__
 __py_cache__
 htmlcov
+.idea
+.vscode
