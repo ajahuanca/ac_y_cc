@@ -1,0 +1,5 @@
+envPRA001
+.env
+__pycache__
+__py_cache__
+htmlcov
